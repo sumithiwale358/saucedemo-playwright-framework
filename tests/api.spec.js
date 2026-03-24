@@ -52,6 +52,7 @@ test.describe('API Tests', () => {
     const api = new ApiHelper(request);
 
     const response = await api.deletePost(1);
+    console.log('Delete response status:', response.status());
 
     expect(response.status()).toBe(200);
   });
